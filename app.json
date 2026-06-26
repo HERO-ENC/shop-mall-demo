@@ -1,0 +1,19 @@
+{
+  "name": "shop-mall-server",
+  "description": "Shop mall demo API (Express + MongoDB) — deploy Server/ subfolder via monorepo buildpack",
+  "repository": "https://github.com/YOUR_USERNAME/Shop-mall-demo",
+  "buildpacks": [
+    { "url": "https://github.com/lstoll/heroku-buildpack-monorepo" },
+    { "url": "heroku/nodejs" }
+  ],
+  "env": {
+    "APP_BASE": {
+      "description": "Subdirectory containing the Node.js server",
+      "value": "Server"
+    },
+    "NODE_ENV": {
+      "description": "Runtime environment",
+      "value": "production"
+    }
+  }
+}

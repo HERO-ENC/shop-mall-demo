@@ -1,0 +1,36 @@
+{
+  "name": "shop-mall-server",
+  "version": "1.0.0",
+  "description": "Shopping mall demo backend (Node.js + Express + MongoDB)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "seed": "node src/utils/seed.js",
+    "promote-admin": "node src/utils/promoteAdmin.js"
+  },
+  "keywords": [
+    "express",
+    "mongodb",
+    "mongoose",
+    "shopping-mall"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.x"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.7.1",
+    "morgan": "^1.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
